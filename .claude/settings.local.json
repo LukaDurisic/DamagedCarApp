@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(cp -r /c/Users/Administrator/Desktop/Projects/damaged-car-app/* /c/Users/Administrator/Desktop/Projects/DamagedCarApp/)",
+      "Bash(cp -r /c/Users/Administrator/Desktop/Projects/damaged-car-app/.* /c/Users/Administrator/Desktop/Projects/DamagedCarApp/)",
+      "Bash(rm -rf /c/Users/Administrator/Desktop/Projects/damaged-car-app)",
+      "Bash(cp -r /c/Users/Administrator/Desktop/Projects/damaged-car-app/package.json /c/Users/Administrator/Desktop/Projects/damaged-car-app/package-lock.json /c/Users/Administrator/Desktop/Projects/damaged-car-app/postcss.config.mjs /c/Users/Administrator/Desktop/Projects/damaged-car-app/README.md /c/Users/Administrator/Desktop/Projects/damaged-car-app/tsconfig.json /c/Users/Administrator/Desktop/Projects/DamagedCarApp/)",
+      "Bash(cp -r /c/Users/Administrator/Desktop/Projects/damaged-car-app/src /c/Users/Administrator/Desktop/Projects/DamagedCarApp/src)",
+      "Bash(cp -r /c/Users/Administrator/Desktop/Projects/damaged-car-app/public /c/Users/Administrator/Desktop/Projects/DamagedCarApp/public)",
+      "Bash(npx next:*)",
+      "Bash(npm install:*)",
+      "WebFetch(domain:universe.roboflow.com)",
+      "WebFetch(domain:docs.roboflow.com)",
+      "WebFetch(domain:inference.roboflow.com)",
+      "Bash(netlify --version)",
+      "Bash(netlify status:*)",
+      "Bash(netlify sites:create:*)",
+      "Bash(netlify api:*)",
+      "Bash(netlify env:set:*)",
+      "Bash(netlify deploy:*)",
+      "Bash(npm ls:*)",
+      "Bash(git init:*)",
+      "Bash(gh auth:*)",
+      "Bash(where gh:*)",
+      "mcp__chrome-devtools__list_pages",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__take_screenshot",
+      "Bash(git config:*)",
+      "Bash(winget install:*)",
+      "Bash(where gh.exe)",
+      "Bash(npm uninstall:*)",
+      "Bash(curl -sL https://github.com/cli/cli/releases/download/v2.67.0/gh_2.67.0_windows_amd64.zip -o /tmp/gh.zip)",
+      "Bash(unzip -o /tmp/gh.zip -d /tmp/gh)",
+      "Bash(cp /tmp/gh/bin/gh.exe /c/Windows/System32/gh.exe)",
+      "Bash(cp /tmp/gh/bin/gh.exe /usr/local/bin/gh.exe)",
+      "Bash(/tmp/gh/bin/gh.exe auth:*)",
+      "Bash(git add:*)",
+      "Bash(git reset:*)",
+      "Bash(git rm:*)"
+    ]
+  }
+}
